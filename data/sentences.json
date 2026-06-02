@@ -1,0 +1,148 @@
+[
+  {
+    "en": "The quick brown fox jumps over the lazy dog.",
+    "zh": "敏捷的棕色狐狸跳过那只懒狗。",
+    "words": [
+      { "word": "quick", "gloss": "adj. 快的，敏捷的" },
+      { "word": "brown", "gloss": "adj. 棕色的" },
+      { "word": "fox", "gloss": "n. 狐狸" },
+      { "word": "lazy", "gloss": "adj. 懒惰的" }
+    ]
+  },
+  {
+    "en": "Practice makes perfect, so keep typing every day.",
+    "zh": "熟能生巧，所以每天坚持练习打字。",
+    "words": [
+      { "word": "practice", "gloss": "n./v. 练习" },
+      { "word": "perfect", "gloss": "adj. 完美的" },
+      { "word": "keep", "gloss": "v. 保持，坚持" }
+    ]
+  },
+  {
+    "en": "A journey of a thousand miles begins with a single step.",
+    "zh": "千里之行，始于足下。",
+    "words": [
+      { "word": "journey", "gloss": "n. 旅程" },
+      { "word": "thousand", "gloss": "num. 一千" },
+      { "word": "single", "gloss": "adj. 单一的" },
+      { "word": "step", "gloss": "n. 一步，步骤" }
+    ]
+  },
+  {
+    "en": "Knowledge is power, but practice is the key.",
+    "zh": "知识就是力量，但练习才是关键。",
+    "words": [
+      { "word": "knowledge", "gloss": "n. 知识" },
+      { "word": "power", "gloss": "n. 力量，权力" },
+      { "word": "key", "gloss": "n. 关键；钥匙" }
+    ]
+  },
+  {
+    "en": "Good code is its own best documentation.",
+    "zh": "好的代码就是最好的文档。",
+    "words": [
+      { "word": "code", "gloss": "n. 代码" },
+      { "word": "documentation", "gloss": "n. 文档，文献" }
+    ]
+  },
+  {
+    "en": "Stay hungry, stay foolish, and never stop learning.",
+    "zh": "求知若饥，虚心若愚，永不停止学习。",
+    "words": [
+      { "word": "hungry", "gloss": "adj. 饥饿的；渴望的" },
+      { "word": "foolish", "gloss": "adj. 愚蠢的" },
+      { "word": "learning", "gloss": "n. 学习" }
+    ]
+  },
+  {
+    "en": "Talk is cheap; show me the code.",
+    "zh": "空谈无益，把代码给我看。",
+    "words": [
+      { "word": "cheap", "gloss": "adj. 便宜的；廉价的" },
+      { "word": "show", "gloss": "v. 展示，显示" }
+    ]
+  },
+  {
+    "en": "Patience and persistence will lead you to success.",
+    "zh": "耐心和坚持会带你走向成功。",
+    "words": [
+      { "word": "patience", "gloss": "n. 耐心" },
+      { "word": "persistence", "gloss": "n. 坚持，毅力" },
+      { "word": "success", "gloss": "n. 成功" }
+    ]
+  },
+  {
+    "en": "The early bird catches the worm.",
+    "zh": "早起的鸟儿有虫吃。",
+    "words": [
+      { "word": "early", "gloss": "adj. 早的" },
+      { "word": "catch", "gloss": "v. 抓住，赶上" },
+      { "word": "worm", "gloss": "n. 虫子" }
+    ]
+  },
+  {
+    "en": "Simplicity is the ultimate sophistication.",
+    "zh": "简约是终极的复杂。",
+    "words": [
+      { "word": "simplicity", "gloss": "n. 简单，朴素" },
+      { "word": "ultimate", "gloss": "adj. 最终的，终极的" },
+      { "word": "sophistication", "gloss": "n. 精致，复杂" }
+    ]
+  },
+  {
+    "en": "Curiosity is the engine of achievement.",
+    "zh": "好奇心是成就的引擎。",
+    "words": [
+      { "word": "curiosity", "gloss": "n. 好奇心" },
+      { "word": "engine", "gloss": "n. 引擎，发动机" },
+      { "word": "achievement", "gloss": "n. 成就" }
+    ]
+  },
+  {
+    "en": "Every problem is an opportunity in disguise.",
+    "zh": "每个问题都是伪装的机会。",
+    "words": [
+      { "word": "problem", "gloss": "n. 问题" },
+      { "word": "opportunity", "gloss": "n. 机会" },
+      { "word": "disguise", "gloss": "n./v. 伪装" }
+    ]
+  },
+  {
+    "en": "The best way to predict the future is to invent it.",
+    "zh": "预测未来最好的方式就是创造它。",
+    "words": [
+      { "word": "predict", "gloss": "v. 预测" },
+      { "word": "future", "gloss": "n. 未来" },
+      { "word": "invent", "gloss": "v. 发明，创造" }
+    ]
+  },
+  {
+    "en": "Errors should never pass silently unless explicitly silenced.",
+    "zh": "错误不应被悄悄忽略，除非有意为之。",
+    "words": [
+      { "word": "errors", "gloss": "n. 错误（复数）" },
+      { "word": "silently", "gloss": "adv. 默默地" },
+      { "word": "explicitly", "gloss": "adv. 明确地" },
+      { "word": "silenced", "gloss": "v. 使沉默（过去分词）" }
+    ]
+  },
+  {
+    "en": "Read the source, build the habit, ship the result.",
+    "zh": "读源码，养习惯，交付成果。",
+    "words": [
+      { "word": "source", "gloss": "n. 来源；源代码" },
+      { "word": "habit", "gloss": "n. 习惯" },
+      { "word": "ship", "gloss": "v. 交付，发布" },
+      { "word": "result", "gloss": "n. 结果，成果" }
+    ]
+  },
+  {
+    "en": "Focus on progress, not perfection, and you will improve.",
+    "zh": "关注进步而非完美，你就会不断提升。",
+    "words": [
+      { "word": "focus", "gloss": "v. 聚焦，专注" },
+      { "word": "progress", "gloss": "n. 进步" },
+      { "word": "improve", "gloss": "v. 改善，提高" }
+    ]
+  }
+]
