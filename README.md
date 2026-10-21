@@ -1,4 +1,4 @@
-# tui-games 🎮
+# tui.games 🎮
 
 A small collection of terminal games built with **Rust + Ratatui**. Run one
 binary, pick a game from the launcher menu, play, and press `Esc` to return.
